@@ -126,6 +126,7 @@ VT={'above':'above','below':'below','side':'the side'};VO=['above','below','side
 OV={}
 for l in open('C:/AI-Projects/pose-work/site/outview.txt',encoding='utf8'):
     if l.strip():a,b=l.strip().split('|');OV[a]=b.split(',') if b else []
+NOVID={'Stretched attend','Aggressive bite','Boxing','Post-copulatory grooming'}  # Stanford page is text only: checked, no clip
 def vs_(v):return ''.join(ic(x) for x in VO if x in v)
 def vt(v):return 'Filmed from '+' and '.join(VT[x] for x in VO if x in v)+'.' if v else 'Camera view not checked.'
 LN={'S':"Stanford's ethogram",'M':'the MABe challenge','H':'HomeCageScan','L':'Live Mouse Tracker','D':'DeepOF','A':'a scored set on this page','P':'a research paper'}
@@ -141,6 +142,7 @@ for l in open('C:/AI-Projects/pose-work/site/allmap.txt',encoding='utf8').read()
     elif t!='-':
         hit=t
         if 'S' in k:seenT.add(n)
+    if n in NOVID:url=''
     if hit:assert hit in N,hit;seenN.add(hit)
     i=0 if hit else 1 if url else 2;cnt[i]+=1
     tip=_h.escape('Named by '+', '.join(LN[c] for c in k)+'. '+(f'Shows the clips of “{hit}”.' if hit and hit.lower()!=n.lower() else ['Clip on this page.','Opens a video on another site.','No video found yet.'][i]),True)
