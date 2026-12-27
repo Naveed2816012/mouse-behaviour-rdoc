@@ -1,0 +1,35 @@
+Licking|innate-motor-patterns|M|Licking the fur is part of the inborn grooming order.
+Licking|olfactory-somatosensory-multimodal-perception|T|Counts as a sign of pain or itch only when the mouse licks the treated spot.
+Rearing at the wall|potential-threat-anxiety|W|Reaching up along the wall is exploring. It may drop with anxiety, and also with low activity.
+Rearing in the open|potential-threat-anxiety|T|Rearing away from the walls is often lower in anxious mice. Compare it with the distance travelled.
+Hanging|execution|W|Hanging needs strength and grip. In a home cage it is mostly climbing or play, so it is not a motor test by itself.
+Defecating|acute-threat-fear|W|Mice often drop more pellets when frightened. Food, gut illness and drugs change the number too.
+Sniffing a mate|social-communication|M|Smell tells the mouse the sex and readiness of the other. This is receiving a social message.
+Sniffing a mate|reward-anticipation|W|It can show sexual interest, but plain curiosity looks the same.
+Walking away|affiliation-and-attachment|T|Ending contact early, compared with control mice, suggests less interest in company or avoidance.
+Circling around another mouse|social-communication|W|It appears in courtship and before fights. What it means depends on what follows.
+Grooming and mounting a cage mate|social-communication|W|Often read as a show of rank between cage mates. RDoC has no construct for rank or dominance.
+Watching another mouse|attention|T|Shows where attention is pointed when the head clearly follows the other mouse.
+Watching another mouse|perception-and-understanding-of-others|W|Looking at a mouse does not show that it is understood.
+Chasing|frustrative-nonreward|T|Counts when chasing rises after an expected reward is withheld. RDoC has no construct for aggression in general.
+Boxing posture|production-of-non-facial-communication|M|An upright stance facing the opponent. The body itself carries the message.
+Boxing posture|acute-threat-fear|T|Counts as defence when the animal is the one being attacked.
+Sideways threat|production-of-non-facial-communication|M|Turning the side of the body to the opponent is a threat display.
+Pinning|social-communication|W|Seen in play between young rats and in fights between adults. Judge it by age and by what follows.
+Copulation|-|RDoC has no construct for mating. The nearest is Initial Response to Reward, because mating is rewarding, but one mating does not measure reward.
+Mounting|-|RDoC has no construct for mating. Score it as sexual behaviour. Under Sustained Threat, NIMH lists only a loss of sexual interest.
+Intromission|-|RDoC has no construct for mating. Report it as a sexual behaviour measure.
+Ejaculation|-|RDoC has no construct for mating. Report it as a sexual behaviour measure.
+Receptive female|-|This posture is a hormone-driven mating reflex. RDoC has no construct for it.
+Unreceptive female|-|Refusing a mate depends mostly on the hormone cycle. RDoC has no construct for it.
+Tearing nest material|innate-motor-patterns|M|Shredding is the first step of nest building, which mice do without being taught.
+Mother on the nest|affiliation-and-attachment|M|Time with the pups is a basic measure of maternal care.
+Pup dragged while nursing|affiliation-and-attachment|T|Counts as rough or broken maternal care when it is frequent, for example after early stress.
+Hostile to a pup|affiliation-and-attachment|T|The opposite of parental care. The change from hostile to caring is what is studied. RDoC has no construct for aggression in general.
+Scratching at the eye|olfactory-somatosensory-multimodal-perception|T|After an itch-causing substance, hind paw scratching shows that the mouse feels itch.
+Wiping the face|olfactory-somatosensory-multimodal-perception|T|After an irritant on the cheek or eye, forepaw wipes suggest pain, while scratching suggests itch.
+Head twitch|-|Used as a sign that a drug acts on serotonin 2A receptors. It is a drug response, so RDoC has no construct for it.
+Seizure|-|A sign of a brain disorder, not a normal brain function, so it falls outside RDoC. Score it on a seizure scale.
+Exploring the hut|potential-threat-anxiety|W|Going in and out can show caution or simple interest in a shelter.
+Looking out of the hut|potential-threat-anxiety|W|Checking from cover looks like risk assessment. It counts only if something could worry the mouse.
+Inside the hut|sleep-wakefulness|W|Mice mostly rest there. The hut hides the mouse, so sleep cannot be confirmed.

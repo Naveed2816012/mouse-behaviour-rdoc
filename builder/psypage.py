@@ -1,0 +1,59 @@
+# the psychology page; exec'd inside site.py after the RDoC answers and clip names are ready
+import html as _h
+_s=lambda t:re.sub('[^a-z0-9]+','-',t.lower()).strip('-');_e=lambda t:_h.escape(t,True)
+ORD=[('Exploring','Exploring','Finding out about a place, an object or another mouse.','Investigative'),('Eating and drinking','Eating and drinking','Taking in food and water.','Ingestive'),('Rest and shelter','Rest and shelter','Finding or making a safe, warm place, and resting in it.','Shelter-seeking'),('Body care','Body care','Keeping the coat and skin in order. We added this one, because grooming has no place in Scott’s nine.','Added'),('Mating','Mating','Courting and mating.','Sexual'),('Caring for others','Caring for others','Looking after pups, or tending another adult.','Epimeletic'),('Fighting and defence','Fighting and defence','Attacking, threatening, escaping and protecting oneself.','Agonistic'),('Toilet','Passing waste','Passing droppings and urine.','Eliminative'),('Several','More than one purpose','The same movement serves many aims. Judge it by what comes next.','Mixed'),('None','No normal purpose','Signs of a drug or a disorder.','Outside')]
+RAW=[l.rstrip('\n').split('|') for l in open('C:/AI-Projects/pose-work/site/psy.txt',encoding='utf8')]
+CL={'L':'y0','I':'y1','R':'y2','X':'y2'};first={}
+for e in E:first.setdefault(e['n'],e)
+SR=json.loads('{}')
+m=dict(re.findall(r"(\w+):\['[^']*','([^']*)'",re.search(r'const SRC=\{.*',bj)[0]));mn={a:(b,c) for a,b,c in re.findall(r"(\w+):\['([^']*)','[^']*','([^']*)'",re.search(r'const SRC=\{.*',bj)[0])}
+for a in('homecage','ventral1','ventral2'):m[a]=m['deg'];mn[a]=mn['deg']
+def src(e,c):return f'Source: <a href="{_e(c["u"])}">{_e(c["mouse"])}</a>, {_e(c["lic"])}' if c.get('u') else f'Source: <a href="{m[e["s"]]}">{_e(mn[e["s"]][0])}</a>, {_e(mn[e["s"]][1])}'
+def card(r):
+    n,p,o,f,t=r;e=first[n];c=e['c'][0];q=_e(n)
+    return f'''<article class="pc" id="y-{_s(n)}"><video data-src="c/{c['f']}.mp4" data-a="{c.get('t0',0)}" data-z="{c.get('t1',0)}" muted loop playsinline preload="none" aria-label="{q}"></video><span class="act"><button type="button" data-big="{c['l']}" data-name="{q}" aria-label="Enlarge {q}">Enlarge</button><button type="button" data-dl="{c['l']}" data-name="{q}" aria-label="Download {q}" hidden>Download</button></span><h4><a href="#b-{_s(n)}">{q}</a></h4><dl><dt>Origin</dt><dd>{OR[o]}</dd><dt>Stage</dt><dd>{PH[f]}</dd>{f'<dt>Learning</dt><dd>{_e(t)}</dd>' if t else ''}</dl><small>{src(e,c)}</small></article>'''
+def L(*a):return ', '.join(f'<a href="#y-{_s(x)}">{x}</a>' if x in N else x for x in a)
+def tab(h,rows):return '<table class="pt"><thead><tr>'+''.join(f'<th>{x}</th>' for x in h)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td data-l="{h[i]}">{x}</td>' for i,x in enumerate(r))+'</tr>' for r in rows)+'</tbody></table>'
+G=[(k,t,d,s,[r for r in RAW if r[1]==k]) for k,t,d,s in ORD];assert sum(len(g[4]) for g in G)==len(N)
+co={k:sum(r[2] in k for r in RAW) for k in('L','I','RX')}
+PB=f'''<header class="ph"><div class="in"><h1>Behaviours in experimental psychology</h1><p>RDoC sorts brain functions. Experimental psychology asks other questions: what is the behaviour for, is it inborn or learned, and how do we test the learning? Here all {len(N)} catalogue behaviours are placed by those questions.</p><p class="pj"><a href="#psy-purpose">Purpose</a><a href="#psy-learning">Kinds of learning</a><a href="#psy-defence">Stages of defence</a><a href="#psy-aggression">Kinds of aggression</a></p></div></header>
+<section class="pb" id="psy-purpose"><div class="in"><h2>What each behaviour is for</h2><p>The groups follow the nine behaviour systems of J. P. Scott, 1958, as described in <a href="https://academic.oup.com/jas/article/32/6/1274/4782753">this review</a>. Pick any box.</p>
+<p class="pk"><span class="y y0">{co['L']} filled: inborn, and strongly changed by learning</span> <span class="y y1">{co['I']} thick border: inborn pattern</span> <span class="y y2">{co['RX']} dashed: reflex, or sign of a disorder</span></p>
+<div class="pm">{''.join(f'<div><h3><a href="#psy-{_s(t)}">{t}</a></h3>'+''.join(f'<a class="y {CL[r[2]]}" href="#y-{_s(r[0])}">{r[0]}</a>' for r in g)+'</div>' for k,t,d,s,g in G)}</div></div></section>
+{''.join(f'<section class="pb pg" id="psy-{_s(t)}"><div class="in"><h3>{t}</h3><p>{d}'+(f' Scott’s name: {s.lower()}.' if s not in('Added','Mixed','Outside') else '')+f'</p><div class="pl">{"".join(map(card,g))}</div></div></section>' for k,t,d,s,g in G)}
+<section class="pb" id="psy-learning"><div class="in"><h2>Kinds of learning</h2><p>The same behaviour can be inborn in one test and learned in another. The test decides which one you are measuring.</p>{tab(['Kind','What happens','Test in mice','Behaviour to score'],[
+['Habituation','The response fades because nothing follows','Same place, object or mouse shown again',L('Rearing, any form','Exploring an object','Sniffing another mouse')],
+['Pavlovian, also called classical or respondent','A signal comes to predict something good or bad','A sound before a shock, or a light before food',L('Freezing','Approaching','Drinking')],
+['Operant, also called instrumental','The result of an act changes how often it is done','Lever or nose poke for food, or escape from a shock',L('Eating','Jumping','Digging')],
+['Learning by watching','The mouse changes after seeing another mouse','Watching a trained mouse, or one in distress',L('Watching another mouse','Freezing')]])}
+<p class="ps2">“Stage” on the cards separates seeking a goal from the final act. The idea comes from Wallace Craig, 1918, and is still <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12865747/">used in rodent tests</a>.</p></div></section>
+<section class="pb" id="psy-defence"><div class="in"><h2>Stages of defence</h2><p>What a frightened mouse does depends on how close the danger is. This is the predatory imminence model of Fanselow and Lester, described <a href="https://fanselowlab.psych.ucla.edu/predatory-imminence-continuum">by Fanselow’s laboratory</a>.</p>{tab(['Stage','The danger','Behaviour to score'],[
+['Before meeting it','Possible, but not seen','Changed feeding and exploring: '+L('Looking out of the hut','Moving around')+', stretched attend'],
+['After meeting it','Seen or heard, not touching',L('Freezing')],
+['At contact','Touching or about to strike',L('Jumping','Attack','Boxing posture')+', fleeing']])}</div></section>
+<section class="pb" id="psy-aggression"><div class="in"><h2>Kinds of aggression</h2><p>K. E. Moyer argued in 1968 that aggression is not one thing. <a href="https://garfield.library.upenn.edu/classics1983/A1983RH47800001.pdf">His own summary</a> lists seven kinds. The movements can look alike, so the situation tells them apart.</p>{tab(['Kind','What sets it off','In mice'],[
+['Predatory','Prey','Attack on a cricket'],
+['Between males','An unfamiliar male',L('Sideways threat','Tail rattling','Attack')],
+['Fear-induced','Being trapped with no way out',L('Boxing posture','Attack')],
+['Irritable','Pain or frustration',L('Attack','Tail rattling')+', after an expected reward is withheld'],
+['Territorial','An intruder in the home area','Resident and intruder test: '+L('Chasing','Attack')],
+['Maternal','A threat to the pups','A nursing female attacks an intruder'],
+['Instrumental','Attack has paid off before','A mouse works for the chance to attack']])}
+<p class="ps2">A chase can be play, courtship or attack. Score what happens next as well.</p></div></section>
+<section class="pb"><div class="in"><h2>How far to trust this</h2><p>The models are published. Placing each behaviour in them is our own reading, so check it before you cite it. The clips show what a behaviour looks like. Most were not filmed in the tests named here.</p></div></section>'''
+PCSS='''#psychology{--bg:light-dark(#ffffff,#121716);--ink:light-dark(#14201e,#edf4f2);--soft:light-dark(#4c5d59,#a9bbb6);--pink:light-dark(#0b6b5d,#5fd0bb);--ph:light-dark(#cfeae3,#143c35);--line:light-dark(#cddcd8,#33433f);background:var(--bg);color:var(--ink)}
+#psychology .in{max-width:1240px;margin:auto}#psychology .ph,#psychology .pb{padding:36px max(4vw,16px)}#psychology .ph{background:var(--ph)}#psychology h1,#psychology h2,#psychology h3{font-family:"Familjen Grotesk",Arial,sans-serif;line-height:1.1;text-wrap:balance;margin:0}#psychology h1{font-size:clamp(34px,4.4vw,56px)}#psychology h2{font-size:clamp(27px,3vw,38px)}#psychology .pg h3{font-size:27px}
+#psychology p{max-width:72ch;margin:10px 0 0}#psychology .ph p{font-size:18px}#psychology a{color:var(--pink)}#psychology .pg{padding-block:22px}#psychology .pg .in{border-top:1px solid var(--line);padding-top:24px}
+#psychology .pj{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px}#psychology .pj a{color:var(--ink);font-weight:700;line-height:44px}
+#psychology .pk{display:flex;flex-wrap:wrap;gap:8px 12px;max-width:none}#psychology .y{font-size:14px;line-height:1.25;padding:7px 9px;text-decoration:none;color:var(--ink)}#psychology .y0{background:var(--pink);color:var(--bg);font-weight:700}#psychology .y1{box-shadow:inset 0 0 0 2px var(--pink);font-weight:700}#psychology .y2{border:1px dashed var(--soft);padding:6px 8px}
+#psychology a.y:hover{text-decoration:underline}#psychology a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pm{columns:5 190px;column-gap:14px;margin-top:24px}.pm>div{break-inside:avoid;margin-bottom:24px}.pm h3{font-size:18px;margin-bottom:8px!important}#psychology .pm h3 a{color:var(--ink);text-decoration:none}#psychology .pm h3 a:hover{text-decoration:underline}.pm .y{display:block;margin-top:5px}
+.pl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 22px;margin-top:20px}.pc video{width:100%;max-width:230px;aspect-ratio:1;object-fit:cover;display:block;background:#111}.pc h4{font:700 18px/1.2 "Familjen Grotesk",Arial,sans-serif;margin:4px 0 6px}#psychology .pc h4 a{color:var(--ink)}
+.pc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin:0;font-size:15px;line-height:1.4}.pc dt{font-weight:700}.pc dd{margin:0}.pc small{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+.pt{width:100%;border-collapse:collapse;margin-top:20px;max-width:1100px}.pt th{text-align:left;font-size:14px;color:var(--soft);font-weight:400;padding:8px 18px 8px 0;border-bottom:2px solid var(--pink)}.pt td{padding:12px 18px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}.pt td:first-child{font-weight:700;width:22%}
+.pl .pc:target h4,.pc:target h4{text-decoration:underline;text-decoration-thickness:3px}
+.pp{margin:10px 0 0;font-size:15px}
+@media(max-width:640px){.pm{columns:2;column-gap:10px}.pt,.pt tbody,.pt tr,.pt td{display:block;width:auto!important}.pt thead{display:none}.pt tr{border-bottom:1px solid var(--line);padding:12px 0}.pt td{border:0;padding:2px 0}.pt td+td::before{content:attr(data-l) ": ";color:var(--soft)}.pl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.pc dl{grid-template-columns:minmax(0,1fr);gap:0}.pc dd{margin-bottom:5px}}
+'''
+PJS='''{const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,vs=[...document.querySelectorAll('#psychology video')],go=v=>{if(!v.src){v.preload='auto';v.src=v.dataset.src;v.addEventListener('loadedmetadata',()=>v.currentTime=+v.dataset.a,{once:true})}if(!calm)v.play().catch(()=>{})};if(calm)vs.forEach(v=>v.controls=true);
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting?go(x.target):x.target.pause()),{rootMargin:'200px'});addEventListener('kick',()=>vs.forEach(v=>{const r=v.getBoundingClientRect();if(r.width&&r.top<innerHeight&&r.bottom>0)go(v)}));vs.forEach(v=>{io.observe(v);v.addEventListener('timeupdate',()=>{if(+v.dataset.z&&v.currentTime>=+v.dataset.z-.12)v.currentTime=+v.dataset.a})})}'''

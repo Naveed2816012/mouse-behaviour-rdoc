@@ -1,0 +1,159 @@
+# group; then label|lists|catalogue name, or = to use the Stanford row, or - for no video
+#Moving and exploring
+Approach|SMLA|=
+General locomotion|SLA|=
+Walking|HA|Walking
+Walking slowly|H|-
+Running|M|-
+Turning|H|-
+Small movements in place|A|Small movements in place
+Search|S|=
+Looking around|D|-
+Foraging|H|-
+Sniffing|SH|=
+Sniffing the floor|L|-
+Stretched attend|SL|=
+Stretching the body|H|-
+Investigating an object|SMLA|=
+Exploring the hut|A|Exploring the hut
+Looking out of the hut|A|Looking out of the hut
+Inside the hut|LA|Inside the hut
+#Rearing, climbing and jumping
+Rearing|SMHLA|=
+Rearing at the wall|A|Rearing at the wall
+Rearing in the open|A|Rearing in the open
+Part rearing|H|-
+Staying reared up|H|-
+Coming down|H|-
+Climbing|MD|-
+Hanging|HA|Hanging
+Hanging by all four paws|H|-
+Landing from a hang|H|-
+Jumping|SH|=
+Repeated jumping|H|-
+Jumping at the wall|L|-
+#Grooming, eating and drinking
+Grooming|SMHA|=
+Face grooming|A|Face grooming
+Body grooming|A|Body grooming
+Genital grooming|M|-
+Scratching|A|Scratching
+Licking|A|Licking
+Feeding|SHA|=
+Chewing|H|-
+Drinking|SHA|=
+Defecating|A|Defecating
+#Resting and sleeping
+Resting|MHA|Resting
+Still and alert|S|=
+Pausing|H|-
+Sleep|SH|=
+Sleep with twitch|SH|=
+Waking up|H|-
+#Nest building and digging
+Building a nest|P|Building a nest
+Digging|SMHA|=
+Push digging|S|=
+Scrape digging|S|=
+Burying|P|Burying
+Carrying|S|=
+Rooting|S|=
+Gathering|S|=
+Sorting|S|=
+Fluffing|S|=
+Fraying|S|=
+Pulling in|S|=
+Shoveling|S|=
+#Meeting other mice
+Attend|S|=
+Sniffing another mouse|MDA|Sniffing another mouse
+Sniffing the face|SML|=
+Sniffing the body|SMD|=
+Sniffing the rear|SMLD|=
+Sniffing each other|M|-
+Side by side|LD|-
+Side by side, facing opposite ways|LD|-
+Following|MLD|-
+Walking in a line|L|-
+Circling another mouse|A|Circling around another mouse
+Walking away|LA|Walking away
+Breaking off contact|M|-
+Avoiding|M|-
+Shepherding|M|-
+Grouping in threes or fours|L|-
+Grooming another mouse|SM|=
+Vigorous grooming of another mouse|S|=
+Huddling|SML|=
+Dogpiling|S|=
+#Fighting and threat
+Attack|SMA|=
+Aggressive bite|S|=
+Fighting|SL|=
+Tussling|M|-
+Boxing|S|=
+Boxing posture|SA|=
+Parrying|S|=
+Defending|M|-
+Chasing|SMLA|=
+Chasing with attack|M|-
+Pin|SA|Pinning
+Side display|SA|=
+Tail rattling|S|=
+Thrust|S|=
+Zig-zag|S|=
+Mounting|SM|=
+Dominance|M|-
+Dominance grooming|M|-
+#Fear, flight and giving in
+Freeze|SM|=
+Crouch|S|=
+Elevated crouch|S|=
+Fleeing|SML|=
+Submissive upright|S|=
+Submissive on the back|SM|=
+#Mating
+Sexual exploring|S|=
+Sexual motivation|S|=
+Sexual pursuing|S|=
+Attempted mount|M|-
+Copulatory mounting|SM|=
+Copulation|SA|=
+Intromission|MP|Intromission
+Ejaculation|MP|Ejaculation
+Female response|S|=
+Unreceptive female|P|Unreceptive female
+Post-copulatory grooming|S|=
+#Mothers and pups
+Giving birth|S|=
+Fetching pups|S|=
+Moving pups|S|=
+Maternal grooming|S|=
+Mother on the nest|P|Mother on the nest
+Pup dragged while nursing|P|Pup dragged while nursing
+Hostile to a pup|P|Hostile to a pup
+Infanticide|S|=
+Nursing: high arch|S|=
+Nursing: low arch|S|=
+Nursing: partial arch|S|=
+Nursing: prone|S|=
+Nursing: bear|S|=
+Nursing: dog|S|=
+Nursing: dog, partial arch|S|=
+Nursing: pig|S|=
+Nursing: sit-split|S|=
+#Itch, pain and seizures
+Scratching at the eye|P|Scratching at the eye
+Wiping|S|=
+Licking a paw|P|Licking a paw
+Flinching|MP|Flinching
+Head twitch|P|Head twitch
+Seizure|P|Seizure
+#Abnormal and repeated
+Bar mouthing|S|=
+Biting an object|M|-
+Circling|S|=
+Looping|S|=
+Route tracing|S|=
+Twirling|S|=
+Barbering|S|=
+Ulcerative dermatitis|S|=

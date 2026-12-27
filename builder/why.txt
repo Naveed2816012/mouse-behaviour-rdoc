@@ -1,0 +1,63 @@
+acute-threat-fear|Freezing|M|Complete stillness except breathing is the classic sign of fear of a danger that is present now.|Freezing
+acute-threat-fear|Jumping|T|Counts as an escape attempt when it starts at the shock, cue or predator. Otherwise it is only jumping.
+potential-threat-anxiety|Moving around|T|What matters is where the mouse moves. Keeping to the walls and avoiding the open centre or arms suggests anxiety.
+potential-threat-anxiety|Rearing, any form|W|Rearing is a way of looking around. It often drops when a mouse is anxious, but also when it is simply less active.
+sustained-threat|Grooming, any form|T|Grooming is compared before and after weeks of stress. A lasting change is the sign, one bout is not.
+sustained-threat|Rearing, any form|W|Exploring may drop after weeks of threat. Illness and tiredness lower it too.
+sustained-threat|Attack|T|Here the attack is the cause. Repeated defeat by an aggressive mouse is the threat, and the defeated mouse is the one scored.
+frustrative-nonreward|Attack|T|Counts when attacks rise after an expected reward is withheld, compared with the same mouse when it was rewarded.|physical and relational aggression
+frustrative-nonreward|Tail rattling|T|A threat signal that can rise together with attacks after an expected reward is withheld.
+reward-responsiveness|Drinking|T|Drinking more sucrose than plain water shows that the mouse responds to reward. Plain drinking mostly shows thirst.
+reward-responsiveness|Eating|T|Eating tasty food without being hungry shows a response to reward. Ordinary eating mostly shows hunger.
+reward-anticipation|Approaching|T|Going to the food port during the cue, before the food arrives, shows that the mouse expects it. This clip shows approach to a mouse.
+initial-response-to-reward|Drinking|T|The first licks and the length of lick bursts show how much the taste is liked.
+initial-response-to-reward|Eating|T|The first bites and mouth movements show the reaction to the food itself.
+reward-satiation|Eating|M|Eating slows and stops as the mouse becomes full. The point where it stops is the measure.
+reward-satiation|Grooming, any form|T|Grooming after a meal is the second step of the usual order: eat, groom, rest.
+reward-satiation|Resting|T|Resting after eating and grooming is the last step of that order, and suggests the mouse is full.
+reward-prediction-error|Approaching|T|Approach to a cue changes when a reward is better or worse than expected. The error signal itself needs a brain recording.|Pavlovian approach
+effort|Eating|T|Eating is the reward here. The measure is how hard the mouse works to reach it.
+olfactory-somatosensory-multimodal-perception|Digging|T|In the buried food test, digging at the right spot shows that the mouse smelled the food. The time to find it is the measure.
+olfactory-somatosensory-multimodal-perception|Flinching|T|A quick paw or body jerk after a touch or heat shows that the mouse felt it.
+olfactory-somatosensory-multimodal-perception|Licking a paw|T|Licking the treated paw shows that the mouse feels something there, often pain. Licking during normal grooming does not count.
+declarative-memory|Exploring an object|T|Spending more time on the new object than on the known one shows that the mouse remembers the known one.
+declarative-memory|Sniffing another mouse|T|Sniffing a new mouse longer than a known one shows that the mouse remembers the known one.
+goal-selection-updating-representation-and-maintenance|Digging|T|In the set-shifting test the mouse chooses a bowl by digging in it. The choice shows whether it follows the new rule.
+limited-capacity|Exploring an object|T|With 3, 4 or 6 objects, finding the new one gets harder. The point where the mouse fails shows its memory limit.
+limited-capacity|Digging|T|In the odour span test, digging marks the bowl with the new smell. The longest list without an error is the measure.
+affiliation-and-attachment|Approaching|M|Choosing to go to another mouse is the first step of social contact.
+affiliation-and-attachment|Sniffing another mouse|M|The most used measure of interest in another mouse.
+affiliation-and-attachment|Fetching pups|M|Bringing pups back to the nest is a basic act of parental care.
+affiliation-and-attachment|Licking a pup|M|Licking and cleaning pups is parental care. More or less of it can change how pups develop.
+affiliation-and-attachment|Grooming another mouse|T|Grooming a stressed cage mate is read as comforting. Between rivals it can also show dominance.
+social-communication|Sniffing another mouse|M|Mice read each other mainly by smell. Sniffing is how the message is received.
+social-communication|Tail rattling|M|A warning that another mouse can hear and see.
+reception-of-non-facial-communication|Freezing|T|Counts when a mouse freezes only because it sees or hears another mouse in distress.
+reception-of-non-facial-communication|Approaching|T|Counts when the mouse goes towards a call, such as a mother going to pup calls from a speaker.
+production-of-non-facial-communication|Tail rattling|M|The mouse sends a threat with its body, without using its face.
+perception-and-understanding-of-others|Sniffing another mouse|T|A difference in sniffing between a known and a new mouse shows that it can tell them apart. It does not show understanding.
+animacy-perception|Approaching|T|Going to a live mouse more than to a toy suggests that it tells living from not living.
+animacy-perception|Exploring an object|T|The object is the comparison. Less interest in it than in a live mouse is the sign.
+action-perception|Attack|W|Used only while another mouse watches the fight. The measure is the watcher's brain activity, not the attack.
+understanding-mental-states|Grooming another mouse|W|Mice groom and lick a trapped or unconscious partner. This does not show that they know what the other feels.
+arousal|Moving around|M|More movement usually means a more alert mouse. Fear and searching raise it too.|Motor Activity
+arousal|Small movements in place|M|Shows a mouse that is awake but calm, between rest and full activity.|Motor Activity
+arousal|Resting|M|The low end of arousal. Stillness from fear is freezing and must be scored apart.
+circadian-rhythms|Moving around|T|Movement by hour over many days shows the daily rhythm. One clip cannot.|Locomotor activity
+circadian-rhythms|Resting|T|Rest by hour over many days is the other half of the daily rhythm.|Sleep-wake
+sleep-wakefulness|Sleeping|M|This is the state itself. From video it is judged by a curled, still posture lasting 40 seconds or more.|Sleep
+sleep-wakefulness|Resting|T|Still but possibly awake. It has to be told apart from sleep by its length or by a brain recording.|Rest-activity patterns
+motor-actions|Moving around|M|Walking and running are the basic actions that every motor measure starts from.
+sensorimotor-dynamics|Walking|T|Step changes on a ladder or split belt show how touch and balance correct movement as it happens.
+initiation|Moving around|T|What counts is the start: how often and how fast the mouse goes from still to moving.
+execution|Walking|M|Stride length, paw order and speed show how well the movement is carried out.
+execution|Moving around|M|Distance and speed show how much movement the mouse can produce.|Activity Level
+inhibition-and-termination|Jumping|T|Counts when jumping repeats again and again and the mouse does not stop. One jump does not count.|Stereotypic behaviors
+inhibition-and-termination|Grooming, any form|T|Counts when bouts are far too long or too many, as if the mouse cannot stop. Normal grooming does not count.|Perseveration
+habit-sensorimotor|Digging|W|Marble burying shows digging. Without a test such as making the food worthless, it does not prove a habit.
+habit-sensorimotor|Burying|W|Often called compulsive, but burying is also normal defence and digging. It does not prove a habit.
+innate-motor-patterns|Face grooming|M|The first part of a fixed order that mice are born with: nose, face, body, tail.
+innate-motor-patterns|Body grooming|M|The later part of the same inborn order. Breaks in the order matter as much as the time.
+innate-motor-patterns|Building a nest|M|Mice build nests without being taught.
+innate-motor-patterns|Digging|M|Mice dig and burrow without being taught.
+innate-motor-patterns|Scratching|M|A fast hind leg rhythm that needs no learning. Many bouts can also mean itch.

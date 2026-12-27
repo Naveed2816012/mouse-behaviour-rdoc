@@ -1,0 +1,58 @@
+Face grooming|Body care|I||
+Body grooming|Body care|I||
+Grooming, any form|Body care|I||In hamsters, food rewards raised face washing far less than digging or rearing. Not every behaviour can be trained equally well.
+Scratching|Body care|R||
+Licking|Body care|I||
+Rearing at the wall|Exploring|I|S|
+Rearing in the open|Exploring|I|S|
+Rearing, any form|Exploring|I|S|Fades as a new place becomes familiar. This is habituation, the simplest form of learning.
+Hanging|Exploring|I|S|
+Moving around|Several|I|S|Running to a goal is learned by reward, for example in a maze.
+Walking|Several|I|S|
+Small movements in place|Several|I||
+Resting|Rest and shelter|I|F|
+Sleeping|Rest and shelter|I|F|
+Eating|Eating and drinking|L|F|Food is the usual reward in operant tests.
+Drinking|Eating and drinking|L|F|Licking before the water arrives shows Pavlovian learning. Water is a usual operant reward.
+Digging|Several|L|S|Used as the learned answer in odour tests: dig in the right bowl, get food.
+Defecating|Toilet|R||Can become a learned response to a place linked with shock.
+Building a nest|Rest and shelter|I|S|
+Burying|Fighting and defence|L||A mouse or rat buries a probe that shocked it. This is learned in one trial.
+Approaching|Exploring|L|S|Approaching a cue for food is Pavlovian. Approaching because it pays off is operant.
+Sniffing another mouse|Exploring|I|S|Fades with a familiar mouse and returns with a new one. This tests social memory.
+Sniffing a mate|Mating|I|S|
+Walking away|Several|L|S|Leaving to escape something unpleasant can be learned by its result.
+Circling around another mouse|Several|I|S|
+Grooming another mouse|Caring for others|I|F|
+Grooming and mounting a cage mate|Fighting and defence|I||
+Watching another mouse|Exploring|I|S|Needed for learning by watching others.
+Attack|Fighting and defence|L|F|Winning makes later attacks more likely. Mice will also work for the chance to attack.
+Chasing|Fighting and defence|I|S|
+Tail rattling|Fighting and defence|I||
+Boxing posture|Fighting and defence|I||
+Sideways threat|Fighting and defence|I||
+Pinning|Fighting and defence|I||
+Freezing|Fighting and defence|L||Inborn to a predator, and learned to a sound or place paired with shock. This is the classic Pavlovian fear test.
+Jumping|Fighting and defence|L||Escape jumping can be learned because it ends the danger.
+Copulation|Mating|I|F|
+Mounting|Mating|I|F|
+Intromission|Mating|R|F|
+Ejaculation|Mating|R|F|
+Receptive female|Mating|R|F|
+Unreceptive female|Mating|I||
+Fetching pups|Caring for others|L|S|Inborn in mothers. Virgin females get better at it by living with a mother and pups.
+Licking a pup|Caring for others|I|F|
+Tearing nest material|Rest and shelter|I|S|
+Mother on the nest|Caring for others|I|F|
+Pup dragged while nursing|Caring for others|I||
+Hostile to a pup|Fighting and defence|L||In male mice it often changes to care after mating and living with a pregnant female.
+Scratching at the eye|Body care|R||
+Wiping the face|Body care|R||
+Licking a paw|Body care|R||
+Flinching|Fighting and defence|R||
+Head twitch|None|R||
+Seizure|None|X||
+Exploring an object|Exploring|I|S|Fades with a known object and returns with a new one. This tests memory without any reward.
+Exploring the hut|Exploring|I|S|
+Looking out of the hut|Exploring|I|S|
+Inside the hut|Rest and shelter|I|F|
